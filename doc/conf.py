@@ -6,9 +6,11 @@
 # -- Project information -----------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
+import time
+
 project = 'Manufacturing Futures Institute'
-copyright = '2025 Carnegie Mellon University'
-author = 'Shobhit Aggarwal'
+author = 'Carnegie Mellon University, Manufacturing Futures Institute'
+copyright = '{}, {}'.format(time.strftime('%Y'), author)
 # release = '1.0'
 
 # -- General configuration ---------------------------------------------------
