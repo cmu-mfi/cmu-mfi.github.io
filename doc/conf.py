@@ -7,7 +7,7 @@
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
 project = 'Manufacturing Futures Institute'
-copyright = 'CMU'
+copyright = '2025 Carnegie Mellon University'
 author = 'Shobhit Aggarwal'
 # release = '1.0'
 
