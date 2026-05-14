@@ -18,6 +18,7 @@ copyright = '{}, {}'.format(time.strftime('%Y'), author)
 
 extensions = [
     'myst_parser',
+    'sphinx_design'
 ]
 
 templates_path = ['_templates']

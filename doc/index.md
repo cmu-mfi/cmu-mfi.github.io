@@ -1,3 +1,10 @@
+```{button-link} https://cmu-mfi.github.io/
+:color: primary
+:shadow:
+cmu-mfi.github.io
+```
+<!-- ref: https://sphinx-design.readthedocs.io/en/latest/badges_buttons.html -->
+
 # Welcome!
 
 Hello, and welcome! You have arrived at the landing page of the [CMU MFI](https://engineering.cmu.edu/mfi/)'s publicly available codebase. This is a repository of code and packages being developed in the course of cutting-edge research, as well as through our unique and collaborative industry partnerships.
