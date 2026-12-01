@@ -25,12 +25,6 @@ The codebase is a collection of:
 
 Here you will find links to various webpages related to our research and projects:
 
-**Active Projects**
-- [Mezzanine Lab](https://cmu-mfi.github.io/testbed)
+- [Robotics](https://cmu-mfi.github.io/robotics)
 - [Digital Data Backbone](https://cmu-mfi.github.io/ddb)
 - [Learning Lab](https://cmu-mfi.github.io/learninglab)
-
-
-**Past Projects**
-- [Robotics Training Center](https://cmu-mfi.github.io/rtc)
-- [Programmable Light Curtains](https://cmu-mfi.github.io/plc-safety)
